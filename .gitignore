@@ -1,0 +1,12 @@
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Environment/secrets
+.env
+*.local
+
+# Database dumps generated locally
+*.dump
+*.backup
